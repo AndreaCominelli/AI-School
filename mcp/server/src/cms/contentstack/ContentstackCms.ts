@@ -28,7 +28,7 @@ class ContentstackCms extends AbstractCms {
             }
             this.cmsKnowledge = totalKnowledge;
         } catch (err) {
-            console.log(err);
+            console.error(err);
             throw err;
         }
     }

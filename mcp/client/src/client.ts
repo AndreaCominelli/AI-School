@@ -42,7 +42,7 @@ class MCPClient {
                 throw new Error("Server script must be a .js or .py file");
             }
             const command = isPy
-                ? process.platform === "win32"
+                ? process.platform === "win32" 
                     ? "python"
                     : "python3"
                 : process.execPath;
@@ -89,8 +89,7 @@ class MCPClient {
     private async processQuery(
         query: string,
     ): Promise<Anthropic.Messages.Message> {
-        let response: Anthropic.Messages.Message =
-            {} as Anthropic.Messages.Message;
+        let response: Anthropic.Messages.Message = {} as Anthropic.Messages.Message;
         let stop: boolean = false;
         this.messages.push({
             role: "user",

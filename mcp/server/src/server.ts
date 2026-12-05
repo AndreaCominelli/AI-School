@@ -19,7 +19,7 @@ class MCPServer {
         }, {instructions: SYSTEM_PROMPT + '\n' +this.cms.getCmsKnowledge()})
     }
 
-    static async create(): Promise<MCPServer> {
+    static async  create(): Promise<MCPServer> {
         if (!this.instance) {
             const cms = await MCPServer.spawnCmsClient();
             this.instance = new MCPServer(cms)

@@ -39,7 +39,7 @@ export const writeFile = async (
     const coolPath = path.join(__dirname, filePath);
     const writeStream = fs.createWriteStream(coolPath, { flags: "a" });
     writeStream.write(line + '\n', (error) => {
-        console.log(error);
+        console.error(error);
         writeStream.close();
     });
 };

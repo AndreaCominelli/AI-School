@@ -121,5 +121,5 @@ const main = async () => {
     }
 };
 
-main();
 // listSkills();
+main();
