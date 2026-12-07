@@ -18,6 +18,7 @@ class MCPClient {
     private tools: Tool[] = [];
     private prompts: Prompt[] = [];
     private messages: MessageParam[] = [];
+    public toolCalls: { name: string; args: unknown; result: string }[] = []; // register tool call for test purposes
     private systemPrompt: TextBlockParam[] = [];
 
     constructor() {
@@ -86,7 +87,7 @@ class MCPClient {
         }
     }
 
-    private async processQuery(
+    async processQuery(
         query: string,
     ): Promise<Anthropic.Messages.Message> {
         let response: Anthropic.Messages.Message = {} as Anthropic.Messages.Message;
@@ -140,15 +141,17 @@ class MCPClient {
                             });   
                         }
 
+                        const resultText = result.content
+                            .filter((b) => b.type === "text")
+                            .map((b) => b.text)
+                            .join("\n");
+
+                        this.toolCalls.push({ name: toolName, args: toolArgs, result: resultText });
+
                         const toolResultMsg: ToolResultBlockParam = {
                             type: "tool_result",
                             tool_use_id: block.id,
-                            content: result.content
-                                .filter(
-                                    (block) => block.type === "text",
-                                )
-                                .map((block) => block.text)
-                                .join("\n"),
+                            content: resultText,
                         };
 
                         toolResults.push(toolResultMsg)
@@ -164,19 +167,22 @@ class MCPClient {
             }
         } while (!stop);
 
-        console.log('--- STOP REASON ---: ', response.stop_reason); // always log the stop reason to get more details on llm outcome
+        // console.log('--- STOP REASON ---: ', response.stop_reason); // always log the stop reason to get more details on llm outcome
 
         return response;
     }
 
-    async chatLoop() {
+    initSystemPrompt() {
         const blocks: TextBlockParam[] = [];
         const instructions = this.mcp.getInstructions();
         if (instructions) {
             blocks.push({ type: "text", text: instructions });
         }
-
         this.systemPrompt = blocks;
+    }
+
+    async chatLoop() {
+        this.initSystemPrompt();
 
         const rl = readline.createInterface({
             input: process.stdin,
@@ -206,6 +212,20 @@ class MCPClient {
 
     async cleanup() {
         await this.mcp.close();
+    }
+
+    async runForEval(query: string) {
+        this.messages = [];     // conversazione pulita per ogni item
+        this.toolCalls = [];
+
+        const response = await this.processQuery(query);
+
+        const finalAnswer = response.content
+            .filter((b) => b.type === "text")
+            .map((b) => b.text)
+            .join("\n");
+
+        return { final_answer: finalAnswer, tool_calls: this.toolCalls };
     }
 }
 

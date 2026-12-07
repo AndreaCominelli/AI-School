@@ -11,6 +11,7 @@ class MCPClient {
     tools = [];
     prompts = [];
     messages = [];
+    toolCalls = []; // register tool call for test purposes
     systemPrompt = [];
     constructor() {
         if (!process.env.MODEL_KEY) {
@@ -110,13 +111,15 @@ class MCPClient {
                                 arguments: toolArgs,
                             });
                         }
+                        const resultText = result.content
+                            .filter((b) => b.type === "text")
+                            .map((b) => b.text)
+                            .join("\n");
+                        this.toolCalls.push({ name: toolName, args: toolArgs, result: resultText });
                         const toolResultMsg = {
                             type: "tool_result",
                             tool_use_id: block.id,
-                            content: result.content
-                                .filter((block) => block.type === "text")
-                                .map((block) => block.text)
-                                .join("\n"),
+                            content: resultText,
                         };
                         toolResults.push(toolResultMsg);
                     }
@@ -130,16 +133,19 @@ class MCPClient {
                 throw err;
             }
         } while (!stop);
-        console.log('--- STOP REASON ---: ', response.stop_reason); // always log the stop reason to get more details on llm outcome
+        // console.log('--- STOP REASON ---: ', response.stop_reason); // always log the stop reason to get more details on llm outcome
         return response;
     }
-    async chatLoop() {
+    initSystemPrompt() {
         const blocks = [];
         const instructions = this.mcp.getInstructions();
         if (instructions) {
             blocks.push({ type: "text", text: instructions });
         }
         this.systemPrompt = blocks;
+    }
+    async chatLoop() {
+        this.initSystemPrompt();
         const rl = readline.createInterface({
             input: process.stdin,
             output: process.stdout,
@@ -166,6 +172,16 @@ class MCPClient {
     }
     async cleanup() {
         await this.mcp.close();
+    }
+    async runForEval(query) {
+        this.messages = []; // conversazione pulita per ogni item
+        this.toolCalls = [];
+        const response = await this.processQuery(query);
+        const finalAnswer = response.content
+            .filter((b) => b.type === "text")
+            .map((b) => b.text)
+            .join("\n");
+        return { final_answer: finalAnswer, tool_calls: this.toolCalls };
     }
 }
 export default MCPClient;
