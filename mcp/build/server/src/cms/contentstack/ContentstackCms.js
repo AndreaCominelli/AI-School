@@ -97,13 +97,12 @@ class ContentstackCms extends AbstractCms {
                 const cmsApiKey = process.env.CMS_API_KEY;
                 const cmsMngmtToken = process.env.CMS_MNG_TOKEN;
                 try {
-                    const response = await axios.get(CONTENT_TYPES_URL, {
+                    const response = await axios.get(`${CONTENT_TYPES_URL}/${uid}`, {
                         headers: {
                             api_key: cmsApiKey,
                             authorization: cmsMngmtToken,
                         },
                         params: version ? { version: version } : {},
-                        url: uid,
                     });
                     return ({
                         content: [

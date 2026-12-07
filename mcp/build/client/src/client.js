@@ -59,8 +59,8 @@ class MCPClient {
                     arguments: prompt.arguments,
                 };
             });
-            console.log("Connected to server with tools:", this.tools.map(({ name }) => name));
-            console.log("Connected to server with prompts:", this.prompts.map(({ name }) => name));
+            console.log("Connected to server with tools:", this.tools.map(({ name, input_schema }) => name + ' - ' + JSON.stringify(input_schema)));
+            console.log("Connected to server with prompts:");
         }
         catch (e) {
             console.log("Failed to connect to MCP server: ", e);
