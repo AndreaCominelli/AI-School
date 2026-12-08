@@ -1,11 +1,11 @@
 import Anthropic from "@anthropic-ai/sdk";
 import type { Chunk } from "./utils.ts";
-import type VectorDB from "./VectorDB.ts";
 import ProgressBar from 'progress';
+import type { IVectorDB } from "./IVectorDB.ts";
 
 const client = new Anthropic();
 
-export type EvalItem = { question: string; chunkId: string; paper: string };
+export type EvalItem = { question: string; chunkId: string; };
 type Metric = { precision: number, mrr: number };
 
 const isUsable = (c: Chunk) =>
@@ -58,8 +58,7 @@ export const buildEvaluationDataset = async (totalChunks: Chunk[]): Promise<Eval
         dataset.push(
             {
                 question: question || '',
-                chunkId: `${sampleChunk.context}-${sampleChunk.id}`,
-                paper: sampleChunk.context,
+                chunkId: `${sampleChunk.context}-${sampleChunk.id}`
             }
         );
         bar.tick();
@@ -68,7 +67,7 @@ export const buildEvaluationDataset = async (totalChunks: Chunk[]): Promise<Eval
     return dataset.filter((item) => item.question);
 }
 
-export const evaluate = async (dataset: EvalItem[], vectorDb: VectorDB): Promise<Metric> => {
+export const evaluate = async (dataset: EvalItem[], vectorDb: IVectorDB): Promise<Metric> => {
     let correctCount = 0;
     let rr = 0;
 
@@ -76,7 +75,7 @@ export const evaluate = async (dataset: EvalItem[], vectorDb: VectorDB): Promise
         const q = evalItem.question;
         const groundThrouth = evalItem.chunkId;
 
-        const documents = await vectorDb.search(q);
+        const documents = await vectorDb.search(q, 10);
         const topDocumentsIds = documents.ranking.map((doc, rank) => ({
             chunkId: doc.document.context + '-' + doc.document.id,
             rank: rank + 1

@@ -3,15 +3,19 @@ import { claudeClient } from "./src/clients.ts";
 import { convertAllFilesInDir, readFileSync, writeFile } from "./src/utils.ts";
 import VectorDB from "./src/VectorDB.ts";
 import { buildEvaluationDataset, evaluate } from "./src/evaluation.ts";
+import type { IVectorDB } from "./src/IVectorDB.ts";
+import VectorDBFile from "./src/VectorDBFile.ts";
 
 const arg = process.argv[2];
+const where = process.argv[3]; // file or db
 
-const main = async (vectorDb: VectorDB) => {
+const main = async (vectorDb: IVectorDB) => {
 
     const query = 'What is introduction speaker representation learning?';
     
     await vectorDb.initDB();
-    const contexts = await vectorDb.search(query);
+
+    const contexts = await vectorDb.search(query, 10);
     const topDocuments = contexts.ranking.map((doc) => doc.document.text).join('\n');
 
     const prompt = `\
@@ -23,7 +27,7 @@ const main = async (vectorDb: VectorDB) => {
         <documents>
         ${topDocuments}
         </documents>
-        Please remain faithful to the underlying context, never deviate from it. If you do not know the answer, please just tell me.
+        Please remain faithful to the underlying context, never deviate from it. If you do not know the answer, please just tell us.
         Answer the question now, and avoid providing preamble such as 'Here is the answer', etc. \
         You must not mentioned the document in the output. Just use it to build a good response. \
     `;
@@ -42,25 +46,43 @@ const main = async (vectorDb: VectorDB) => {
     }
 };
 
-let vectorDb;
+let vectorDb: IVectorDB;
 
 switch (arg) { 
     case 'infer':
-        vectorDb = VectorDB.instance('../data/json/');
+        if (where === 'file') {
+            vectorDb = VectorDBFile.instance('../data/json/');
+        } else if (where === 'db') {
+            vectorDb = VectorDB.instance('../data/json/');
+        } else {
+            throw new Error("VectorDB type not valid");
+        }
         main(vectorDb);
         break;
     case 'convert':
         convertAllFilesInDir('./data/papers', '../data/json');
         break;
     case 'evaluate':
-        vectorDb = VectorDB.instance('../data/json/');
+        if (where === 'file') {
+            vectorDb = VectorDBFile.instance('../data/json/');
+        } else if (where === 'db') {
+            vectorDb = VectorDB.instance('../data/json/');
+        } else {
+            throw new Error("VectorDB type not valid");
+        }
         const samplesString = readFileSync('./src/evaluation.json');
         const samples = JSON.parse(samplesString);
         const result = await evaluate(samples, vectorDb);
         console.log(result);
         break;
     case 'create-dataset':
-        vectorDb = VectorDB.instance('../data/json/');
+        if (where === 'file') {
+            vectorDb = VectorDBFile.instance('../data/json/');
+        } else if (where === 'db') {
+            vectorDb = VectorDB.instance('../data/json/');
+        } else {
+            throw new Error("VectorDB type not valid");
+        }
         const datasetSamples = await buildEvaluationDataset(vectorDb.getInputData());
         const datasetSamplesString = JSON.stringify(datasetSamples);
         await writeFile('./evaluation.json', datasetSamplesString);
@@ -69,3 +91,4 @@ switch (arg) {
         console.log("Command not implemented");
         break;
 }
+

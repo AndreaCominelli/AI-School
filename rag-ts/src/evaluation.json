@@ -1,367 +1,270 @@
 [
     {
-        "question": "Why does the ECAPA-TDNN-based pipeline overfit and fail to converge in the iterative second stage, and what initialization choice contributes to this rapid data fitting?",
-        "chunkId": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data.-10-2",
-        "paper": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data."
+        "question": "What EER does the SSRL-trained ResNet reach on the VoxCeleb 1-O trial after a single training round, and how does that compare with the fifth round of the iterative two-stage approach?",
+        "chunkId": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data.-9-2"
     },
     {
-        "question": "What learning rate schedule and optimizer were used during the second-stage iterative training, and how was the classifier layer initialized at the start of each round?",
-        "chunkId": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data.-9-0",
-        "paper": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data."
+        "question": "What effect does removing the label queue have on the speaker verification error rates and the number of clusters found during self-supervised training?",
+        "chunkId": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data.-12-0"
     },
     {
-        "question": "What evaluation metrics are used to assess clustering quality, and how is the semantic purity of each pseudo cluster measured against the ground truth labels?",
-        "chunkId": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data.-9-2",
-        "paper": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data."
+        "question": "Which self-supervised approach yields the lower equal error rate on the VoxCeleb 1-O test set when paired with the ECAPA-TDNN backbone, and how does its result compare with the best two-stage iterative baseline's score?",
+        "chunkId": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data.-10-0"
     },
     {
-        "question": "What statistical modeling technique was widely used to represent speaker features probabilistically before deep learning became prevalent in speaker representation learning?",
-        "chunkId": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data.-3-1",
-        "paper": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data."
+        "question": "What happens to the number of speaker clusters in a self-supervised speaker recognition system when it is trained without an exponential moving average update or without a pseudo label queue, compared with the full method that includes both?",
+        "chunkId": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data.-12-1"
     },
     {
-        "question": "How does lengthening the pseudo label queue affect speaker verification error and the number of converged clusters, and is there a point beyond which extra history stops helping?",
-        "chunkId": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data.-13-2",
-        "paper": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data."
+        "question": "What method does the passage propose for building a stronger teacher model without labeled pretraining, by combining earlier student checkpoints, and how are its parameters updated?",
+        "chunkId": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data.-6-0"
     },
     {
-        "question": "Which training components help keep the number of pseudo-clusters from collapsing too rapidly during online clustering, and what final cluster counts result when those components are removed?",
-        "chunkId": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data.-12-2",
-        "paper": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data."
+        "question": "What approach can be used to avoid the collapse to a single prediction when training a speaker representation model with self-generated labels, so that the model is not trained directly on its own predictions?",
+        "chunkId": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data.-1-1"
     },
     {
-        "question": "How can a model be trained on its own generated pseudo labels without collapsing into one trivial prediction for every input, and what technique separates the label-generation step from the training step so that this confirmation-bias failure is avoided?",
-        "chunkId": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data.-1-2",
-        "paper": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data."
+        "question": "How can instructors make the idea of stakeholders part of a statistics course in a genuine way, and why do violated assumptions or approximations provide the natural point for linking formulas and theorems to ethical concerns?",
+        "chunkId": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E.-10-1"
     },
     {
-        "question": "What datasets and trial lists are used to train and evaluate the self-supervised speaker verification model, and how many speakers and trials does each evaluation set contain?",
-        "chunkId": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data.-8-0",
-        "paper": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data."
+        "question": "How many principles and total elements do the American Statistical Association's ethical guidelines contain, as referenced for teaching statistical practice to students?",
+        "chunkId": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E.-14-0"
     },
     {
-        "question": "What distinguishes DINO's output representation from the discrete class predictions used in the proposed SSRL method, and why does this difference matter for training?",
-        "chunkId": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data.-2-1",
-        "paper": "arXiv:2401.01473v3 [eess.AS] 31 May 2025 1 Self-supervised Reflective Learning through Self-distillation and Online Clustering for Speaker Representation Learning Danwei Cai, Zexin Cai, Ze Li, and Ming Li, Senior Member, IEEE Abstract—Speaker representation learning is crucial for voice recognition systems, with recent advances in self-supervised approaches reducing dependency on labeled data."
+        "question": "How do the National Academies' and ASA's recommendations on ethical practice differ from standard research ethics training, and why do existing research ethics materials fall short for quantitative instructors?",
+        "chunkId": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E.-5-0"
     },
     {
-        "question": "How might academic programs and the broader data science community ensure that ethical considerations, such as responsible data handling and privacy protection, are built into training and professional standards?",
-        "chunkId": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E.-3-1",
-        "paper": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E."
+        "question": "How should an instructor distinguish harms that can truly never be known from harms that exist but simply haven't been identified yet, and what does that imply about whether a decision can be made?",
+        "chunkId": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E.-9-0"
     },
     {
-        "question": "What approach do the authors suggest for embedding ethical content into statistics and data science coursework, beyond simply attaching professional codes to a syllabus or discussing unethical examples?",
-        "chunkId": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E.-4-0",
-        "paper": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E."
+        "question": "How can statistics instructors use the American Statistical Association's ethical guidelines to help students build a professional identity and reason about the consequences of decisions in hypothesis testing?",
+        "chunkId": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E.-14-1"
     },
     {
-        "question": "How should an instructor go about extending a stakeholder analysis of harms and benefits when a method's assumptions or approximations break down, and why does it matter to repeat this across multiple topics?",
-        "chunkId": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E.-9-0",
-        "paper": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E."
+        "question": "How can a stakeholder analysis be used to surface ethical harms and benefits in a quantitative course, particularly when a formula or method relies on assumptions or approximations that may not hold?",
+        "chunkId": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E.-8-0"
     },
     {
-        "question": "How should a statistician handle an ethical dilemma that the professional code doesn't explicitly cover, and is it acceptable to look for loopholes in the rules to justify questionable conduct?",
-        "chunkId": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E.-22-0",
-        "paper": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E."
+        "question": "What approach did the authors take to weaving ethical material into a mostly quantitative statistics class, and which elements of ethical reasoning did their syllabus actually cover?",
+        "chunkId": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E.-16-1"
     },
     {
-        "question": "How might an educator teaching quantitative material guide students through a structured process for handling an ethical problem that arises when a statistical or mathematical method's underlying assumptions or approximations fail, including choosing between a character-based and a consequence-based way of reasoning?",
-        "chunkId": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E.-7-0",
-        "paper": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E."
+        "question": "How should a statistician handle the ethical obligation to avoid claiming more privacy protection than the law actually provides when working with sensitive data?",
+        "chunkId": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E.-25-0"
     },
     {
-        "question": "What challenges arise when using NIH-style case studies to teach ethical practice in statistics and data science courses, particularly for quantitative instructors whose courses center on formulas and proofs?",
-        "chunkId": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E.-5-0",
-        "paper": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E."
+        "question": "What machine learning approach, built on gradient-boosted decision trees, was used to forecast the next developmental stage's spatial distribution of sog-expressing cells in Drosophila embryos, using spatial point process features such as Ripley's K-function?",
+        "chunkId": "PREDICTING FUTURE STATES WITH SPATIAL POINT PROCESSES IN SINGLE MOLECULE RESOLUTION SPATIAL TRANSCRIPTOMICS Biraaj Rout⋆,1,4 Priyanshi Borad ⋆,2 Parisa Boodaghi Malidarreh⋆,1,4 Mohammad Sadegh Nasr 1,4 Jillur Rahman Saurav1,4 Kelli Fenelon2 Jai Prakash Veerla1,4 Jacob M.-1-0"
     },
     {
-        "question": "How can a stakeholder analysis be used in quantitative courses like statistics or data science to teach ethical reasoning without relying on narrative case studies about research subjects?",
-        "chunkId": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E.-2-0",
-        "paper": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E."
+        "question": "Which imaging approach lets researchers watch transcription from a specific enhancer reporter construct in living fly embryos, with a fluorescent tag that marks newly made RNA at the site of transcription in each nucleus?",
+        "chunkId": "PREDICTING FUTURE STATES WITH SPATIAL POINT PROCESSES IN SINGLE MOLECULE RESOLUTION SPATIAL TRANSCRIPTOMICS Biraaj Rout⋆,1,4 Priyanshi Borad ⋆,2 Parisa Boodaghi Malidarreh⋆,1,4 Mohammad Sadegh Nasr 1,4 Jillur Rahman Saurav1,4 Kelli Fenelon2 Jai Prakash Veerla1,4 Jacob M.-1-1"
     },
     {
-        "question": "How might a statistics course be structured so that its final portion requires students to justify analytic choices by considering affected parties and professional ethics guidelines, rather than focusing only on computation or software use?",
-        "chunkId": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E.-15-1",
-        "paper": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E."
+        "question": "What did the mixed-effects analysis reveal about whether the pipeline's error on the DV and mean measures differed significantly between the sogD ∆Su(H) and sogD groups?",
+        "chunkId": "PREDICTING FUTURE STATES WITH SPATIAL POINT PROCESSES IN SINGLE MOLECULE RESOLUTION SPATIAL TRANSCRIPTOMICS Biraaj Rout⋆,1,4 Priyanshi Borad ⋆,2 Parisa Boodaghi Malidarreh⋆,1,4 Mohammad Sadegh Nasr 1,4 Jillur Rahman Saurav1,4 Kelli Fenelon2 Jai Prakash Veerla1,4 Jacob M.-4-1"
     },
     {
-        "question": "How can assumptions and approximations stipulated in mathematical proofs and formulae be used as a teaching opportunity to introduce ethical considerations into quantitative statistics courses?",
-        "chunkId": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E.-6-1",
-        "paper": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E."
+        "question": "What criteria did the researchers weigh when choosing between a finer and a coarser spatial discretization for their model, and which specific cell size did they ultimately adopt over the smaller option?",
+        "chunkId": "PREDICTING FUTURE STATES WITH SPATIAL POINT PROCESSES IN SINGLE MOLECULE RESOLUTION SPATIAL TRANSCRIPTOMICS Biraaj Rout⋆,1,4 Priyanshi Borad ⋆,2 Parisa Boodaghi Malidarreh⋆,1,4 Mohammad Sadegh Nasr 1,4 Jillur Rahman Saurav1,4 Kelli Fenelon2 Jai Prakash Veerla1,4 Jacob M.-3-1"
     },
     {
-        "question": "What ethical obligations do statisticians have toward people and animals who take part in studies or whose data is used, including requirements around consent, privacy, ethical review, and minimizing harm or unnecessary subject numbers?",
-        "chunkId": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E.-24-0",
-        "paper": "Facilitating the Integration of Ethical Reasoning into Quantitative Courses: Stakeholder Analysis, Ethical Practice Standards, and Case Studies Rochelle E."
+        "question": "Which machine learning regressor gave the lowest error across MSE, MAE, and absolute error when compared on the control dataset, with Ripley's K function serving as an input feature in the pipeline?",
+        "chunkId": "PREDICTING FUTURE STATES WITH SPATIAL POINT PROCESSES IN SINGLE MOLECULE RESOLUTION SPATIAL TRANSCRIPTOMICS Biraaj Rout⋆,1,4 Priyanshi Borad ⋆,2 Parisa Boodaghi Malidarreh⋆,1,4 Mohammad Sadegh Nasr 1,4 Jillur Rahman Saurav1,4 Kelli Fenelon2 Jai Prakash Veerla1,4 Jacob M.-8-0"
     },
     {
-        "question": "Which imaging-derived features were used to characterize spatial patterns of active cells in Drosophila embryos across nuclear cycles and developmental stages, including distribution moments along two body axes, a spatial correlation statistic, and cell counts per grid cell?",
-        "chunkId": "PREDICTING FUTURE STATES WITH SPATIAL POINT PROCESSES IN SINGLE MOLECULE RESOLUTION SPATIAL TRANSCRIPTOMICS Biraaj Rout⋆,1,4 Priyanshi Borad ⋆,2 Parisa Boodaghi Malidarreh⋆,1,4 Mohammad Sadegh Nasr 1,4 Jillur Rahman Saurav1,4 Kelli Fenelon2 Jai Prakash Veerla1,4 Jacob M.-2-1",
-        "paper": "PREDICTING FUTURE STATES WITH SPATIAL POINT PROCESSES IN SINGLE MOLECULE RESOLUTION SPATIAL TRANSCRIPTOMICS Biraaj Rout⋆,1,4 Priyanshi Borad ⋆,2 Parisa Boodaghi Malidarreh⋆,1,4 Mohammad Sadegh Nasr 1,4 Jillur Rahman Saurav1,4 Kelli Fenelon2 Jai Prakash Veerla1,4 Jacob M."
+        "question": "How do researchers set up live imaging of Drosophila embryos so that the whole dorsal-ventral axis is captured at high temporal resolution without harming the embryos, and what fluorescent markers do they use to track nuclei and transcription sites?",
+        "chunkId": "PREDICTING FUTURE STATES WITH SPATIAL POINT PROCESSES IN SINGLE MOLECULE RESOLUTION SPATIAL TRANSCRIPTOMICS Biraaj Rout⋆,1,4 Priyanshi Borad ⋆,2 Parisa Boodaghi Malidarreh⋆,1,4 Mohammad Sadegh Nasr 1,4 Jillur Rahman Saurav1,4 Kelli Fenelon2 Jai Prakash Veerla1,4 Jacob M.-2-0"
     },
     {
-        "question": "What did the mixed-effects analysis reveal about whether the sogD and sogD ∆Su(H) groups differ significantly in average positional error along the anterior-posterior axis versus dorsoventral error and overall mean error?",
-        "chunkId": "PREDICTING FUTURE STATES WITH SPATIAL POINT PROCESSES IN SINGLE MOLECULE RESOLUTION SPATIAL TRANSCRIPTOMICS Biraaj Rout⋆,1,4 Priyanshi Borad ⋆,2 Parisa Boodaghi Malidarreh⋆,1,4 Mohammad Sadegh Nasr 1,4 Jillur Rahman Saurav1,4 Kelli Fenelon2 Jai Prakash Veerla1,4 Jacob M.-4-1",
-        "paper": "PREDICTING FUTURE STATES WITH SPATIAL POINT PROCESSES IN SINGLE MOLECULE RESOLUTION SPATIAL TRANSCRIPTOMICS Biraaj Rout⋆,1,4 Priyanshi Borad ⋆,2 Parisa Boodaghi Malidarreh⋆,1,4 Mohammad Sadegh Nasr 1,4 Jillur Rahman Saurav1,4 Kelli Fenelon2 Jai Prakash Veerla1,4 Jacob M."
+        "question": "What is the form of the reference strategy defined over multiple trading periods, where the reference value is a constant on each sub-interval of the trading horizon, with an initial adjustment at time zero and a terminal value at the end of the horizon?",
+        "chunkId": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China.-16-1"
     },
     {
-        "question": "Which grid size did the researchers ultimately choose, and why did they reject the smallest candidate size despite it yielding the lowest RMSE and MAE values?",
-        "chunkId": "PREDICTING FUTURE STATES WITH SPATIAL POINT PROCESSES IN SINGLE MOLECULE RESOLUTION SPATIAL TRANSCRIPTOMICS Biraaj Rout⋆,1,4 Priyanshi Borad ⋆,2 Parisa Boodaghi Malidarreh⋆,1,4 Mohammad Sadegh Nasr 1,4 Jillur Rahman Saurav1,4 Kelli Fenelon2 Jai Prakash Veerla1,4 Jacob M.-3-1",
-        "paper": "PREDICTING FUTURE STATES WITH SPATIAL POINT PROCESSES IN SINGLE MOLECULE RESOLUTION SPATIAL TRANSCRIPTOMICS Biraaj Rout⋆,1,4 Priyanshi Borad ⋆,2 Parisa Boodaghi Malidarreh⋆,1,4 Mohammad Sadegh Nasr 1,4 Jillur Rahman Saurav1,4 Kelli Fenelon2 Jai Prakash Veerla1,4 Jacob M."
+        "question": "Under what conditions does the broker prefer to stay close to the reference liquidation strategy versus moving away from it, and how does the sign of the correlation between the stock price and execution risk determine this choice?",
+        "chunkId": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China.-9-0"
     },
     {
-        "question": "What machine learning approach, built on gradient-boosted decision trees, was used to forecast the subsequent stage's spatial distribution of sog-expressing cells in Drosophila embryos, using spatial statistics of point patterns as input features?",
-        "chunkId": "PREDICTING FUTURE STATES WITH SPATIAL POINT PROCESSES IN SINGLE MOLECULE RESOLUTION SPATIAL TRANSCRIPTOMICS Biraaj Rout⋆,1,4 Priyanshi Borad ⋆,2 Parisa Boodaghi Malidarreh⋆,1,4 Mohammad Sadegh Nasr 1,4 Jillur Rahman Saurav1,4 Kelli Fenelon2 Jai Prakash Veerla1,4 Jacob M.-1-0",
-        "paper": "PREDICTING FUTURE STATES WITH SPATIAL POINT PROCESSES IN SINGLE MOLECULE RESOLUTION SPATIAL TRANSCRIPTOMICS Biraaj Rout⋆,1,4 Priyanshi Borad ⋆,2 Parisa Boodaghi Malidarreh⋆,1,4 Mohammad Sadegh Nasr 1,4 Jillur Rahman Saurav1,4 Kelli Fenelon2 Jai Prakash Veerla1,4 Jacob M."
+        "question": "How can a broker-dealer's optimal order execution be structured under a client's benchmark constraint so that the resulting trading trajectories are combinations of implementation shortfall and target close orders, with general benchmark strategies approximated by piecewise constant ones?",
+        "chunkId": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China.-1-0"
     },
     {
-        "question": "How does the bootstrap resampling analysis show that the model's error on the sogD dataset compares with that on the sogD ∆Su(H) dataset, and what does the 95% confidence interval for the difference in DV error reveal about which dataset yields better predictions?",
-        "chunkId": "PREDICTING FUTURE STATES WITH SPATIAL POINT PROCESSES IN SINGLE MOLECULE RESOLUTION SPATIAL TRANSCRIPTOMICS Biraaj Rout⋆,1,4 Priyanshi Borad ⋆,2 Parisa Boodaghi Malidarreh⋆,1,4 Mohammad Sadegh Nasr 1,4 Jillur Rahman Saurav1,4 Kelli Fenelon2 Jai Prakash Veerla1,4 Jacob M.-5-0",
-        "paper": "PREDICTING FUTURE STATES WITH SPATIAL POINT PROCESSES IN SINGLE MOLECULE RESOLUTION SPATIAL TRANSCRIPTOMICS Biraaj Rout⋆,1,4 Priyanshi Borad ⋆,2 Parisa Boodaghi Malidarreh⋆,1,4 Mohammad Sadegh Nasr 1,4 Jillur Rahman Saurav1,4 Kelli Fenelon2 Jai Prakash Veerla1,4 Jacob M."
+        "question": "Here is a question a researcher might ask to locate this passage:\n\nWhat framework does the study use to model the optimal liquidation of a large order when execution risk is present, and how are reference strategies such as implementation shortfall and time-constant trading incorporated into the optimal execution problem?",
+        "chunkId": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China.-4-1"
     },
     {
-        "question": "Here is a self-contained question that the passage answers:\n\nHow can the problem of executing a broker's order under execution risk, when the client supplies a reference trading strategy, be reformulated, and how is the optimal strategy characterized in feedback form, with a closed-form solution arising when execution risk disappears?",
-        "chunkId": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China.-25-0",
-        "paper": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China."
+        "question": "Here is a question a researcher might ask that this passage answers:\n\nHow can the uncertainty in an order's realized execution be modeled in optimal trade execution, so that the broker's inventory no longer follows a purely deterministic path even though the scheduled trading rate is fixed?",
+        "chunkId": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China.-5-0"
     },
     {
-        "question": "Which trading benchmarks compare execution against the price at the start of a trade versus the closing price, and what do the VWAP and TWAP strategies each track?",
-        "chunkId": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China.-3-0",
-        "paper": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China."
+        "question": "What effect does increasing the terminal block-trade penalty parameter have on how much inventory is left at the end of the trading period under the optimal execution strategy?",
+        "chunkId": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China.-22-0"
     },
     {
-        "question": "How can a broker-dealer's optimal order execution, constrained to follow a client-specified benchmark strategy under execution risk, be expressed as a combination of implementation shortfall and target close orders?",
-        "chunkId": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China.-1-0",
-        "paper": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China."
+        "question": "Which limit of the ATM skew derivative, as maturity goes to zero, is shared by the one-factor model and the path-dependent model, and what is its value in terms of the vol-of-vol, correlation, roughness, and initial variance parameters?",
+        "chunkId": "Volatility models in practice: Rough, Path-dependent or Markovian?-7-0"
     },
     {
-        "question": "What happens to the remaining inventory at the terminal time under the optimal trading strategy as the penalty for a final block trade becomes very large?",
-        "chunkId": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China.-22-0",
-        "paper": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China."
+        "question": "What calibration error statistics did the rough Bergomi model achieve compared with the one-factor, two-factor, and path-dependent Bergomi models across the SPX options data, and which model fit the SPX at-the-money skew term structure best?",
+        "chunkId": "Volatility models in practice: Rough, Path-dependent or Markovian?-12-0"
     },
     {
-        "question": "Here is a question that this passage answers, phrased as a researcher searching for it without having read it:\n\nWhat objective does a broker pursue when executing a large order over a fixed horizon, if the broker's preferences are modeled by a constant absolute risk aversion utility, and how does the problem reduce to the risk-neutral case as the risk-aversion parameter vanishes?",
-        "chunkId": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China.-7-0",
-        "paper": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China."
+        "question": "How stable are the calibrated parameters of volatility models over the following weeks, and does a rough Bergomi model require more frequent recalibration than the path-dependent or one-factor Bergomi alternatives?",
+        "chunkId": "Volatility models in practice: Rough, Path-dependent or Markovian?-10-0"
     },
     {
-        "question": "Here is a self-contained question that the passage answers:\n\nHow can the uncertainty in executing pre-scheduled trade orders be incorporated into an optimal execution model, so that the broker's realized inventory no longer follows the intended trading rate exactly?",
-        "chunkId": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China.-5-0",
-        "paper": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China."
+        "question": "Does the long-term S&P 500 at-the-money skew, when fitted as a power law in maturity over horizons from about one year to three years, decay more steeply than the classical T^(-1/2) rate reported in earlier literature, and what is the estimated exponent?",
+        "chunkId": "Volatility models in practice: Rough, Path-dependent or Markovian?-14-0"
     },
     {
-        "question": "What does the sensitivity analysis show about how the optimal trading strategy changes as the correlation between the stock price and execution risk varies, and does the choice of that correlation noticeably alter the strategy?",
-        "chunkId": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China.-19-0",
-        "paper": "Leveraging IS and TC: Optimal order execution subject to reference strategies Xue Cheng1, Peng Guo1, and Tai-Ho Wang2 1LMEQF, Department of Financial Mathematics, School of Mathematical Sciences, Peking University, Beijing 100871, China."
+        "question": "What property of the Riemann-Liouville fractional Brownian motion, with Hurst parameter in (0, 1/2), makes it unsuitable to be treated as a semimartingale and forces its paths to be less regular than standard Brownian motion?\n\nAlternatively, a more direct formulation:\n\nWhat kind of stochastic process do rough volatility models use to describe spot volatility, and how is its path regularity controlled by a parameter restricted to the interval (0, 1/2)?",
+        "chunkId": "Volatility models in practice: Rough, Path-dependent or Markovian?-2-1"
     },
     {
-        "question": "Does fitting the global S&P 500 implied volatility surface, including its short-maturity at-the-money skew, favor rough Bergomi models over their one-factor and two-factor Markovian counterparts, or is the rough model's singular fractional kernel at zero the source of its misfit?",
-        "chunkId": "Volatility models in practice: Rough, Path-dependent or Markovian?-3-0",
-        "paper": "Volatility models in practice: Rough, Path-dependent or Markovian?"
+        "question": "What is the ranking of volatility models by how accurately they forecast future S&P 500 implied volatility surfaces when calibrated across both short and long maturities, and how does the rough Bergomi model compare to the one-factor model in that setting?",
+        "chunkId": "Volatility models in practice: Rough, Path-dependent or Markovian?-15-0"
     },
     {
-        "question": "Which quantity is used to measure the at-the-money skew of implied volatility, and how is it defined in terms of the implied volatility's sensitivity to log-moneyness at maturity T?",
-        "chunkId": "Volatility models in practice: Rough, Path-dependent or Markovian?-4-1",
-        "paper": "Volatility models in practice: Rough, Path-dependent or Markovian?"
+        "question": "Under what short-maturity conditions does the at-the-money implied volatility skew and curvature asymptotically match a near-the-money expansion of the implied volatility, with the skew scaling like 2γ₁ + sγ₂ over 12√τ and the curvature like γ₂ − 2γ₁² over 12s√τ?",
+        "chunkId": "Short-Term Asymptotics of Volatility Skew and Curvature Based on Cumulants Liexin Cheng, Xue Cheng November 2024 Abstract We introduce a novel cumulant-based method for approximating the shape of implied volatility smiles, applicable to the widely-used stochastic volatility models and distribution-based asset pricing models.-7-0"
     },
     {
-        "question": "Does the long-term SPX at-the-money skew follow a power law steeper than the T^(-1/2) decay reported in earlier literature, and what exponent is estimated for it?",
-        "chunkId": "Volatility models in practice: Rough, Path-dependent or Markovian?-14-0",
-        "paper": "Volatility models in practice: Rough, Path-dependent or Markovian?"
+        "question": "Here is a question a researcher might ask to locate this passage:\n\nWhat model-independent expansion, built from the cumulants of the standardized log return at maturity, yields approximate formulas for call option prices and implied volatility as functions of log-moneyness and time to maturity?",
+        "chunkId": "Short-Term Asymptotics of Volatility Skew and Curvature Based on Cumulants Liexin Cheng, Xue Cheng November 2024 Abstract We introduce a novel cumulant-based method for approximating the shape of implied volatility smiles, applicable to the widely-used stochastic volatility models and distribution-based asset pricing models.-5-0"
     },
     {
-        "question": "Which procedure is used to estimate the Hurst index of simulated realized volatility, namely how are the empirical q-variations computed over a range of timescales and then turned into a slope estimate?",
-        "chunkId": "Volatility models in practice: Rough, Path-dependent or Markovian?-16-1",
-        "paper": "Volatility models in practice: Rough, Path-dependent or Markovian?"
+        "question": "What backward recursion, defined one period at a time, determines the super-hedging price process of a claim in a discrete-time market, and what is its terminal condition?",
+        "chunkId": "arXiv:2401.05713v1 [q-fin.MF] 11 Jan 2024 Super-hedging-pricing formulas and Immediate-Profit arbitrage for market models under random horizon Tahir Choulli Mathematical and Statistical Sciences Dept.-2-1"
     },
     {
-        "question": "How does the one-factor Bergomi model's Ornstein–Uhlenbeck driver, with its mean reversion and vol-of-vol scaling controlled by a single Hurst-like parameter that may be negative, serve as a Markovian stand-in for the path-dependent model, and what makes its parameters directly comparable for calibration?",
-        "chunkId": "Volatility models in practice: Rough, Path-dependent or Markovian?-6-1",
-        "paper": "Volatility models in practice: Rough, Path-dependent or Markovian?"
+        "question": "Here is a self-contained question the passage answers:\n\nWhat is the main contribution of this work regarding how the set of super-hedging prices changes when the random horizon is stochastic, and how does it relate to Immediate-Profit arbitrage for the stopped model?",
+        "chunkId": "arXiv:2401.05713v1 [q-fin.MF] 11 Jan 2024 Super-hedging-pricing formulas and Immediate-Profit arbitrage for market models under random horizon Tahir Choulli Mathematical and Statistical Sciences Dept.-1-0"
     },
     {
-        "question": "What does the calibration study find about how well rough Bergomi models match the SPX at-the-money skew at short maturities compared with the one-factor and path-dependent Bergomi models?",
-        "chunkId": "Volatility models in practice: Rough, Path-dependent or Markovian?-11-0",
-        "paper": "Volatility models in practice: Rough, Path-dependent or Markovian?"
+        "question": "Under what conditions does the essential supremum of a conditional-expectation-type quantity under a modified probability measure coincide with the essential supremum restricted to the event where a certain auxiliary variable is positive, and what can be concluded about the event where the former is negative while the earlier variable remains positive?",
+        "chunkId": "arXiv:2401.05713v1 [q-fin.MF] 11 Jan 2024 Super-hedging-pricing formulas and Immediate-Profit arbitrage for market models under random horizon Tahir Choulli Mathematical and Statistical Sciences Dept.-11-1"
     },
     {
-        "question": "How do rough volatility models with Hurst parameter below one half compare to one-factor Markovian models, in terms of fitting S&P 500 implied volatility smiles across maturities from about one week to three months?",
-        "chunkId": "Volatility models in practice: Rough, Path-dependent or Markovian?-1-0",
-        "paper": "Volatility models in practice: Rough, Path-dependent or Markovian?"
+        "question": "Here is one question the passage answers:\n\nWhat closed-form expression gives the optimal linear prediction coefficient for a scalar prediction problem with mean-zero real-valued variables, and what is the smallest mean squared prediction error that can be attained with it?",
+        "chunkId": "arXiv:2401.06326v4 [math.ST] 4 Mar 2025 Optimal linear prediction with functional observations: Why you can use a simple post-dimension reduction estimator Won-Ki Seo∗ University of Sydney Abstract: We study the optimal linear prediction of a random function that takes values in an infinite dimensional Hilbert space.-2-0"
     },
     {
-        "question": "What model-independent framework do researchers use to describe the risk-neutral asset price as an exponential of a drift term plus a stochastic process, and which conditions on that process's cumulants yield asymptotic formulas for implied volatility and its at-the-money skew and curvature?",
-        "chunkId": "Short-Term Asymptotics of Volatility Skew and Curvature Based on Cumulants Liexin Cheng, Xue Cheng November 2024 Abstract We introduce a novel cumulant-based method for approximating the shape of implied volatility smiles, applicable to the widely-used stochastic volatility models and distribution-based asset pricing models.-4-1",
-        "paper": "Short-Term Asymptotics of Volatility Skew and Curvature Based on Cumulants Liexin Cheng, Xue Cheng November 2024 Abstract We introduce a novel cumulant-based method for approximating the shape of implied volatility smiles, applicable to the widely-used stochastic volatility models and distribution-based asset pricing models."
+        "question": "Here is a question a researcher might ask that this passage answers:\n\nCan a simple estimator that first reduces the dimension of functional data (for example, by projecting onto leading principal components) and then fits a linear predictor still achieve the best possible prediction error asymptotically when the predictor is a random function in an infinite-dimensional Hilbert space, even though the optimal linear predictor may not be uniquely defined or consistently estimable?",
+        "chunkId": "arXiv:2401.06326v4 [math.ST] 4 Mar 2025 Optimal linear prediction with functional observations: Why you can use a simple post-dimension reduction estimator Won-Ki Seo∗ University of Sydney Abstract: We study the optimal linear prediction of a random function that takes values in an infinite dimensional Hilbert space.-1-0"
     },
     {
-        "question": "Which conditions on the cumulants of an asset's log return ensure that the at-the-money implied volatility skew and curvature converge at a definite rate, and how do these conditions relate to the return's skewness and kurtosis?",
-        "chunkId": "Short-Term Asymptotics of Volatility Skew and Curvature Based on Cumulants Liexin Cheng, Xue Cheng November 2024 Abstract We introduce a novel cumulant-based method for approximating the shape of implied volatility smiles, applicable to the widely-used stochastic volatility models and distribution-based asset pricing models.-4-0",
-        "paper": "Short-Term Asymptotics of Volatility Skew and Curvature Based on Cumulants Liexin Cheng, Xue Cheng November 2024 Abstract We introduce a novel cumulant-based method for approximating the shape of implied volatility smiles, applicable to the widely-used stochastic volatility models and distribution-based asset pricing models."
+        "question": "Here is a question a researcher might ask to locate this passage:\n\nWhen the predictor and response are scalar random variables, what closed-form expression gives the best linear predictor coefficient, and what minimal mean squared prediction error does it achieve, and under what law-of-large-numbers conditions does the plug-in estimator built from sample averages consistently recover these quantities, but then fail to carry over when the variables take values in an infinite-dimensional Hilbert space?",
+        "chunkId": "arXiv:2401.06326v4 [math.ST] 4 Mar 2025 Optimal linear prediction with functional observations: Why you can use a simple post-dimension reduction estimator Won-Ki Seo∗ University of Sydney Abstract: We study the optimal linear prediction of a random function that takes values in an infinite dimensional Hilbert space.-2-1"
     },
     {
-        "question": "What asymptotic expressions for the at-the-money skew and curvature of implied volatility emerge as time to maturity approaches zero, and how can they be derived from the underlying asset's distributional properties using only cumulant-based assumptions, without committing to a specific stochastic process?",
-        "chunkId": "Short-Term Asymptotics of Volatility Skew and Curvature Based on Cumulants Liexin Cheng, Xue Cheng November 2024 Abstract We introduce a novel cumulant-based method for approximating the shape of implied volatility smiles, applicable to the widely-used stochastic volatility models and distribution-based asset pricing models.-2-1",
-        "paper": "Short-Term Asymptotics of Volatility Skew and Curvature Based on Cumulants Liexin Cheng, Xue Cheng November 2024 Abstract We introduce a novel cumulant-based method for approximating the shape of implied volatility smiles, applicable to the widely-used stochastic volatility models and distribution-based asset pricing models."
+        "question": "What conditions must an estimator of the operator satisfy to be consistent when the spectral gaps of the covariance operator's eigenvalues are assumed to be unrestricted, and how do regularized least squares approaches compare in terms of needing such eigenstructure assumptions?",
+        "chunkId": "arXiv:2401.06326v4 [math.ST] 4 Mar 2025 Optimal linear prediction with functional observations: Why you can use a simple post-dimension reduction estimator Won-Ki Seo∗ University of Sydney Abstract: We study the optimal linear prediction of a random function that takes values in an infinite dimensional Hilbert space.-9-1"
     },
     {
-        "question": "What backward recursion, defined one period at a time, gives the super-hedging price process of a claim by applying a one-period super-hedging operator to the next-period price, starting from the terminal payoff, and what role does the conditional essential supremum play in that operator?",
-        "chunkId": "arXiv:2401.05713v1 [q-fin.MF] 11 Jan 2024 Super-hedging-pricing formulas and Immediate-Profit arbitrage for market models under random horizon Tahir Choulli Mathematical and Statistical Sciences Dept.-2-1",
-        "paper": "arXiv:2401.05713v1 [q-fin.MF] 11 Jan 2024 Super-hedging-pricing formulas and Immediate-Profit arbitrage for market models under random horizon Tahir Choulli Mathematical and Statistical Sciences Dept."
+        "question": "Can a simple two-step procedure, which first projects the predictor onto its leading principal directions from the sample covariance and then runs least squares on the reduced predictor, still deliver predictions that asymptotically reach the smallest achievable mean squared prediction error, even when the operator relating the response to the predictor cannot be consistently estimated and no eigenstructure assumptions hold?",
+        "chunkId": "arXiv:2401.06326v4 [math.ST] 4 Mar 2025 Optimal linear prediction with functional observations: Why you can use a simple post-dimension reduction estimator Won-Ki Seo∗ University of Sydney Abstract: We study the optimal linear prediction of a random function that takes values in an infinite dimensional Hilbert space.-3-0"
     },
     {
-        "question": "Under what condition on a filtered model (X, H) does the absence of arbitrage of the first kind (AIP) hold, and how does this relate to the process X being constant or to transforms of X by bounded H-predictable integrands?",
-        "chunkId": "arXiv:2401.05713v1 [q-fin.MF] 11 Jan 2024 Super-hedging-pricing formulas and Immediate-Profit arbitrage for market models under random horizon Tahir Choulli Mathematical and Statistical Sciences Dept.-20-1",
-        "paper": "arXiv:2401.05713v1 [q-fin.MF] 11 Jan 2024 Super-hedging-pricing formulas and Immediate-Profit arbitrage for market models under random horizon Tahir Choulli Mathematical and Statistical Sciences Dept."
+        "question": "What neural network architecture is used to represent the solution at each timestep in this deep minimizing movement approach, and which prior architecture does its layer design follow?",
+        "chunkId": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H.-7-0"
     },
     {
-        "question": "Under what condition on the initial capital and hedging position at time t-1 does a G-adapted superhedging requirement for a payoff equal to g_t on the event {τ > t} plus K_τ on {τ ≤ t} hold, once it is reduced to inequalities almost surely on the events {τ ≤ t-1}, {τ = t}, and {τ > t}?",
-        "chunkId": "arXiv:2401.05713v1 [q-fin.MF] 11 Jan 2024 Super-hedging-pricing formulas and Immediate-Profit arbitrage for market models under random horizon Tahir Choulli Mathematical and Statistical Sciences Dept.-17-1",
-        "paper": "arXiv:2401.05713v1 [q-fin.MF] 11 Jan 2024 Super-hedging-pricing formulas and Immediate-Profit arbitrage for market models under random horizon Tahir Choulli Mathematical and Statistical Sciences Dept."
+        "question": "What numerical strategy do the authors propose for valuing financial derivatives under jump-diffusion dynamics, one that uses neural networks to discretize the governing integro-differential equation in a way that combines implicit and explicit time-stepping?",
+        "chunkId": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H.-2-0"
     },
     {
-        "question": "What backward recursion, based on the conditional essential supremum, computes the super-hedging price process in a discrete-time model without transaction costs, and what condition must hold for the infimum price to be an actual price?",
-        "chunkId": "arXiv:2401.05713v1 [q-fin.MF] 11 Jan 2024 Super-hedging-pricing formulas and Immediate-Profit arbitrage for market models under random horizon Tahir Choulli Mathematical and Statistical Sciences Dept.-2-0",
-        "paper": "arXiv:2401.05713v1 [q-fin.MF] 11 Jan 2024 Super-hedging-pricing formulas and Immediate-Profit arbitrage for market models under random horizon Tahir Choulli Mathematical and Statistical Sciences Dept."
+        "question": "Which three sources of dependence between asset prices does the passage identify as driving the arbitrage-free option price, and how does a common Poisson process affect them?",
+        "chunkId": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H.-3-2"
     },
     {
-        "question": "Here is a question a researcher might ask to locate this passage:\n\nWhy does the simple plug-in estimator of the optimal linear predictor, which works consistently for scalar time series via the weak law of large numbers, fail to be consistent when the observations are random elements of an infinite-dimensional Hilbert space, even when the operator is bounded with eigenvalues bounded away from zero?",
-        "chunkId": "arXiv:2401.06326v4 [math.ST] 4 Mar 2025 Optimal linear prediction with functional observations: Why you can use a simple post-dimension reduction estimator Won-Ki Seo∗ University of Sydney Abstract: We study the optimal linear prediction of a random function that takes values in an infinite dimensional Hilbert space.-2-1",
-        "paper": "arXiv:2401.06326v4 [math.ST] 4 Mar 2025 Optimal linear prediction with functional observations: Why you can use a simple post-dimension reduction estimator Won-Ki Seo∗ University of Sydney Abstract: We study the optimal linear prediction of a random function that takes values in an infinite dimensional Hilbert space."
+        "question": "Which numerical methods can produce option price solutions over an entire time-space domain rather than at isolated points, and why does this make sensitivities like Greeks easier to compute compared with local solvers?",
+        "chunkId": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H.-15-1"
     },
     {
-        "question": "What does the empirical evidence show about the excess mean squared prediction error of the proposed estimator as the sample size grows, even though the estimator is not consistent for the operator?",
-        "chunkId": "arXiv:2401.06326v4 [math.ST] 4 Mar 2025 Optimal linear prediction with functional observations: Why you can use a simple post-dimension reduction estimator Won-Ki Seo∗ University of Sydney Abstract: We study the optimal linear prediction of a random function that takes values in an infinite dimensional Hilbert space.-12-1",
-        "paper": "arXiv:2401.06326v4 [math.ST] 4 Mar 2025 Optimal linear prediction with functional observations: Why you can use a simple post-dimension reduction estimator Won-Ki Seo∗ University of Sydney Abstract: We study the optimal linear prediction of a random function that takes values in an infinite dimensional Hilbert space."
+        "question": "What drift term does the martingale condition impose on each stock in a multi-asset Merton jump-diffusion model when the jump sizes are lognormal with mean μJ and variance σJ², given a risk-free rate r, diffusion volatility σi, and jump intensity λ?",
+        "chunkId": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H.-3-1"
     },
     {
-        "question": "What is the practical rule for choosing the truncation level k_T in a functional linear predictor, and how does it relate to the scree-plot elbow method used for selecting principal components?",
-        "chunkId": "arXiv:2401.06326v4 [math.ST] 4 Mar 2025 Optimal linear prediction with functional observations: Why you can use a simple post-dimension reduction estimator Won-Ki Seo∗ University of Sydney Abstract: We study the optimal linear prediction of a random function that takes values in an infinite dimensional Hilbert space.-7-0",
-        "paper": "arXiv:2401.06326v4 [math.ST] 4 Mar 2025 Optimal linear prediction with functional observations: Why you can use a simple post-dimension reduction estimator Won-Ki Seo∗ University of Sydney Abstract: We study the optimal linear prediction of a random function that takes values in an infinite dimensional Hilbert space."
+        "question": "What computational advantage does reusing neural network parameters from the previous time step provide when the minimizing movement approach is used for pricing options?",
+        "chunkId": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H.-2-2"
     },
     {
-        "question": "What conditions must hold on the eigenstructure of the covariance operator for a proposed estimator to be consistent as the sample size grows, and how do these compare with regularized least squares alternatives that avoid spectral gap requirements?",
-        "chunkId": "arXiv:2401.06326v4 [math.ST] 4 Mar 2025 Optimal linear prediction with functional observations: Why you can use a simple post-dimension reduction estimator Won-Ki Seo∗ University of Sydney Abstract: We study the optimal linear prediction of a random function that takes values in an infinite dimensional Hilbert space.-9-1",
-        "paper": "arXiv:2401.06326v4 [math.ST] 4 Mar 2025 Optimal linear prediction with functional observations: Why you can use a simple post-dimension reduction estimator Won-Ki Seo∗ University of Sydney Abstract: We study the optimal linear prediction of a random function that takes values in an infinite dimensional Hilbert space."
+        "question": "Which two numerical approaches are used to evaluate the integral operator inside the loss function, and how do they trade off accuracy against computational time?",
+        "chunkId": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H.-9-0"
     },
     {
-        "question": "Can a simple estimator that first reduces the dimension of functional predictors (for example, by projecting onto a finite set of principal components) and then fits a standard linear predictor achieve asymptotically optimal mean square prediction error when the random function lives in an infinite-dimensional Hilbert space, and under what minimal conditions does this hold?",
-        "chunkId": "arXiv:2401.06326v4 [math.ST] 4 Mar 2025 Optimal linear prediction with functional observations: Why you can use a simple post-dimension reduction estimator Won-Ki Seo∗ University of Sydney Abstract: We study the optimal linear prediction of a random function that takes values in an infinite dimensional Hilbert space.-1-0",
-        "paper": "arXiv:2401.06326v4 [math.ST] 4 Mar 2025 Optimal linear prediction with functional observations: Why you can use a simple post-dimension reduction estimator Won-Ki Seo∗ University of Sydney Abstract: We study the optimal linear prediction of a random function that takes values in an infinite dimensional Hilbert space."
+        "question": "What landscape features does the wave-stability-based approach (WSGA) produce for the cell cycle model at a growth factor of 0.5 and diffusion coefficient 0.1, and which phases and checkpoints do those features correspond to?",
+        "chunkId": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally.-9-1"
     },
     {
-        "question": "Which numerical approach combines a deep residual neural network time-stepping scheme with an implicit-explicit minimizing movement discretization to price European basket options whose underlying assets follow jump-diffusion processes, and how does it handle the integral term?",
-        "chunkId": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H.-1-0",
-        "paper": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H."
+        "question": "What method would let a researcher simplify the stochastic dynamics near a limit cycle by first building a distribution on the cycle and then treating the diffusion in the normal plane as stationary, so that the differential equations for the covariance reduce to matrix equations and run faster?",
+        "chunkId": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally.-12-1"
     },
     {
-        "question": "Which family of time-stepping schemes was chosen for this neural-network-based option pricing method because of its A(α)-stability and the low cost of evaluating the expensive network-based spatial operator only once per step, and what is the simplest member of that family?",
-        "chunkId": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H.-2-2",
-        "paper": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H."
+        "question": "How could a Gaussian-approximation-based method for computing energy landscapes of periodic stochastic systems, which avoids full covariance growth by treating the tangential and orthogonal directions separately, be applied to empirical data, and what limitation prevents its direct use on such data?",
+        "chunkId": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally.-13-0"
     },
     {
-        "question": "Which operator splitting makes the pricing PIDE's leading part self-adjoint, and what does the remaining term contain?",
-        "chunkId": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H.-4-0",
-        "paper": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H."
+        "question": "What method can partially capture the abnormal probability \"explosion\" into the interior of a limit cycle in a synthetic oscillatory network, where other approximation approaches fail to anticipate the vanishing of the cycle?",
+        "chunkId": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally.-7-0"
     },
     {
-        "question": "Here is a self-contained question the passage answers:\n\nHow do the CPU runtimes and pricing accuracy of a proposed IMEX minimizing movement neural method compare with a deep BSDE solver with jumps and a deep Galerkin method when pricing a five-asset European basket call option under a jump-diffusion model with uncorrelated assets?",
-        "chunkId": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H.-15-0",
-        "paper": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H."
+        "question": "What problem arises when the covariance of Gaussian components in the weighted stochastic Gaussian approximation method is applied to periodic or oscillatory dynamical systems, and why does this limit its use there?",
+        "chunkId": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally.-4-0"
     },
     {
-        "question": "Here is a question a researcher might ask to locate this passage:\n\nHow can option prices at very high asset-price levels be estimated when the numerical solution is confined to a bounded spatial domain, and what projection rule maps those points back into the truncated region using a linear approximation along the payoff's direction?",
-        "chunkId": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H.-6-0",
-        "paper": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H."
+        "question": "Here is a question that this passage answers:\n\nWhat kind of weighting scheme does the DDGA method use in place of constant weight functions, and what information is that weight derived from when constructing the density and energy landscape?",
+        "chunkId": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally.-5-1"
     },
     {
-        "question": "Which neural network design is used to represent the approximate solution at each timestep in this option pricing method, and what prior architecture is it adapted from?",
-        "chunkId": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H.-7-0",
-        "paper": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H."
+        "question": "Which computational method gives the most accurate approximation of the probability distribution for a synthetic three-repressor oscillatory network in E. coli, and how does its advantage over the alternatives change when the noise is small?",
+        "chunkId": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally.-6-0"
     },
     {
-        "question": "Which numerical integration and time-stepping combinations were used to price a 15-asset European basket call option with one-year maturity, and how did their errors compare in this high-dimensional setting?",
-        "chunkId": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H.-12-0",
-        "paper": "A DEEP IMPLICIT-EXPLICIT MINIMIZING MOVEMENT METHOD FOR OPTION PRICING IN JUMP-DIFFUSION MODELS EMMANUIL H."
+        "question": "What two quantities, one measuring how regular the oscillations are and the other capturing the persistent circulation along the limit cycle, are used to assess how stable a noisy gene oscillator is, and how do they track each other as noise intensity and decay-rate ratio vary?",
+        "chunkId": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally.-8-0"
     },
     {
-        "question": "What method, when applied to the mammalian cell cycle network, reveals an extra basin tied to the G2 phase and a saddle point marking the M checkpoint, and aligns better with single-cell RNA sequencing data than the alternative landscape construction approach?",
-        "chunkId": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally.-10-0",
-        "paper": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally."
+        "question": "Here is a question the passage answers:\n\nWhat quantity characterizes how a small perturbation in one species' steady-state concentration spreads to the concentrations of all species in a chemical reaction network, and why is it preferable to the basis-dependent sensitivity matrix?",
+        "chunkId": "Cramer-Rao bound and absolute sensitivity in chemical reaction networks Dimitri Loutchko∗1, Yuki Sughiyama2, and Tetsuya J.-2-1"
     },
     {
-        "question": "Which approximation technique, proposed to tackle the covariance explosion problem in oscillatory stochastic systems, decomposes the noise into tangential and normal components and is shown to outperform the WSGA and the EGA with weak correlation assumption in both accuracy and computational efficiency?",
-        "chunkId": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally.-3-0",
-        "paper": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally."
+        "question": "What method do the authors use to construct basis-independent sensitivities for chemical reaction networks, and what central mathematical tool underpins it?",
+        "chunkId": "Cramer-Rao bound and absolute sensitivity in chemical reaction networks Dimitri Loutchko∗1, Yuki Sughiyama2, and Tetsuya J.-1-0"
     },
     {
-        "question": "Which method gives the most accurate approximation of the probability distribution for a synthetic three-repressor oscillatory network under low noise, when compared against Langevin simulation results using divergence and relative distance measures?",
-        "chunkId": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally.-6-0",
-        "paper": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally."
+        "question": "Here's a self-contained question a researcher might ask to locate this passage:\n\nWhat matrix inequality gives a lower bound on the covariance matrix of the vector V for a quasi-thermostatic chemical reaction network, where the bound is expressed in terms of V^T, U, and a matrix g with a factor η, and the inequality holds in the positive semidefinite sense?",
+        "chunkId": "Cramer-Rao bound and absolute sensitivity in chemical reaction networks Dimitri Loutchko∗1, Yuki Sughiyama2, and Tetsuya J.-13-1"
     },
     {
-        "question": "What method could be used to speed up computing the covariance matrix for noisy oscillators by first building a distribution on the limit cycle and then treating diffusion in the orthogonal normal plane as a stationary process, turning most differential equations into matrix equations?",
-        "chunkId": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally.-12-1",
-        "paper": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally."
+        "question": "Here is a question a researcher might ask that this passage answers:\n\nIf the map from steady-state concentrations to conserved quantities has a differentiable local inverse at a steady state, how can the sensitivity of concentrations to changes in conserved quantities be expressed, and what is it called in terms of the inverse map's derivative?",
+        "chunkId": "Cramer-Rao bound and absolute sensitivity in chemical reaction networks Dimitri Loutchko∗1, Yuki Sughiyama2, and Tetsuya J.-8-0"
     },
     {
-        "question": "What relationship did the researchers find between the coherence measure and the flux integration as the noise level was held fixed in the repressilator analysis, and how strongly do their trends agree?",
-        "chunkId": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally.-8-0",
-        "paper": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally."
+        "question": "Which two forms of the IDH enzyme share the same absolute sensitivity values, and what are those values approximately?",
+        "chunkId": "Cramer-Rao bound and absolute sensitivity in chemical reaction networks Dimitri Loutchko∗1, Yuki Sughiyama2, and Tetsuya J.-17-1"
     },
     {
-        "question": "Which cell cycle phases does the landscape from the WSGA method map onto, and where are the checkpoints located between them?",
-        "chunkId": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally.-9-1",
-        "paper": "1 Quantifying energy landscape of high-dimensional oscillatory systems by diffusion decomposition Shirui Bian1,†, Ruisong Zhou1,†, Wei Lin1,2,4,5,∗, Chunhe Li1,2,3,6,∗ 1 School of Mathematical Sciences, Fudan University, Shanghai 200433, China 2 Shanghai Center for Mathematical Sciences, Fudan University, Shanghai 200438, China 3 Institute of Science and Technology for Brain-Inspired Intelligence and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200433, China 4 Shanghai Artificial Intelligence Laboratory, Shanghai 200232, China 5 State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institute of Brain Science, Fudan University, Shanghai 200032, China 6 Lead contact † These authors contributed equally."
+        "question": "Which result stands out when comparing the aggregated-data models to the individual-level models, and what does that imply about what the aggregated models can tell a practitioner regarding the variability of treatment effects across conditions?",
+        "chunkId": "Multilevel Metamodels: Enhancing Inference, Interpretability, and Generalizability in Monte Carlo Simulation Studies Joshua B.-25-0"
     },
     {
-        "question": "What lower bound does a quasi-thermostatic chemical reaction network's covariance matrix satisfy, expressed in terms of the matrices V and U, the matrix η, and the notion that the difference is positive semidefinite?",
-        "chunkId": "Cramer-Rao bound and absolute sensitivity in chemical reaction networks Dimitri Loutchko∗1, Yuki Sughiyama2, and Tetsuya J.-13-1",
-        "paper": "Cramer-Rao bound and absolute sensitivity in chemical reaction networks Dimitri Loutchko∗1, Yuki Sughiyama2, and Tetsuya J."
+        "question": "How do the false positive rates of unadjusted, covariate-adjusted, and treatment-covariate interacted regression estimators compare across different levels of treatment-covariate interaction and covariate-outcome correlation, as well as across proportions of units treated?",
+        "chunkId": "Multilevel Metamodels: Enhancing Inference, Interpretability, and Generalizability in Monte Carlo Simulation Studies Joshua B.-26-0"
     },
     {
-        "question": "Here is a question the passage answers:\n\nHow can the effect of changing the concentration of one chemical on the steady-state concentration of another be quantified, when the steady state is parametrized by conserved quantities and the change is applied through the conservation matrix?",
-        "chunkId": "Cramer-Rao bound and absolute sensitivity in chemical reaction networks Dimitri Loutchko∗1, Yuki Sughiyama2, and Tetsuya J.-9-0",
-        "paper": "Cramer-Rao bound and absolute sensitivity in chemical reaction networks Dimitri Loutchko∗1, Yuki Sughiyama2, and Tetsuya J."
+        "question": "How can a multilevel mixed-effects model be used to analyze simulation study results, and when is it not the most suitable approach compared with simply averaging performance across conditions?",
+        "chunkId": "Multilevel Metamodels: Enhancing Inference, Interpretability, and Generalizability in Monte Carlo Simulation Studies Joshua B.-36-0"
     },
     {
-        "question": "What values of the forward and reverse rate constants, and which relation among the reverse rate constants, are used to compute the absolute sensitivity α4 in this figure, and how is the steady-state manifold parametrized?",
-        "chunkId": "Cramer-Rao bound and absolute sensitivity in chemical reaction networks Dimitri Loutchko∗1, Yuki Sughiyama2, and Tetsuya J.-28-0",
-        "paper": "Cramer-Rao bound and absolute sensitivity in chemical reaction networks Dimitri Loutchko∗1, Yuki Sughiyama2, and Tetsuya J."
+        "question": "What regression specification would a simulation study use to compare the average power of several estimators against a baseline, with indicator variables for each estimator type and condition-level covariates such as sample size and treatment effect?",
+        "chunkId": "Multilevel Metamodels: Enhancing Inference, Interpretability, and Generalizability in Monte Carlo Simulation Studies Joshua B.-8-0"
     },
     {
-        "question": "What are the two conserved quantities used to parametrize the two-dimensional steady state manifold of the chemical reaction network, and how does this parametrization relate to computing the absolute sensitivity?",
-        "chunkId": "Cramer-Rao bound and absolute sensitivity in chemical reaction networks Dimitri Loutchko∗1, Yuki Sughiyama2, and Tetsuya J.-19-0",
-        "paper": "Cramer-Rao bound and absolute sensitivity in chemical reaction networks Dimitri Loutchko∗1, Yuki Sughiyama2, and Tetsuya J."
-    },
-    {
-        "question": "Which property of the matrix of absolute sensitivities, defined via a basis of the kernel of the stoichiometric transpose, guarantees that its trace equals the dimension of that kernel, and does the value of this trace depend on which basis is chosen?",
-        "chunkId": "Cramer-Rao bound and absolute sensitivity in chemical reaction networks Dimitri Loutchko∗1, Yuki Sughiyama2, and Tetsuya J.-10-0",
-        "paper": "Cramer-Rao bound and absolute sensitivity in chemical reaction networks Dimitri Loutchko∗1, Yuki Sughiyama2, and Tetsuya J."
-    },
-    {
-        "question": "Which pair of species in the reaction network shows identical absolute sensitivity values, and what are those approximate values, based on randomized parameter sampling over a million trials?",
-        "chunkId": "Cramer-Rao bound and absolute sensitivity in chemical reaction networks Dimitri Loutchko∗1, Yuki Sughiyama2, and Tetsuya J.-17-1",
-        "paper": "Cramer-Rao bound and absolute sensitivity in chemical reaction networks Dimitri Loutchko∗1, Yuki Sughiyama2, and Tetsuya J."
-    },
-    {
-        "question": "What approach to analyzing Monte Carlo simulation output uses a multilevel regression framework to handle the correlated observations created when many estimators are applied to one simulated dataset, and how might this approach make simulation results easier to interpret and more broadly applicable?",
-        "chunkId": "Multilevel Metamodels: Enhancing Inference, Interpretability, and Generalizability in Monte Carlo Simulation Studies Joshua B.-1-0",
-        "paper": "Multilevel Metamodels: Enhancing Inference, Interpretability, and Generalizability in Monte Carlo Simulation Studies Joshua B."
-    },
-    {
-        "question": "How can a regression model fitted to simulation output be used to quantify the average effect of simulation conditions, such as sample size, on estimator performance measures like bias or power, and to test hypotheses about those effects?",
-        "chunkId": "Multilevel Metamodels: Enhancing Inference, Interpretability, and Generalizability in Monte Carlo Simulation Studies Joshua B.-3-0",
-        "paper": "Multilevel Metamodels: Enhancing Inference, Interpretability, and Generalizability in Monte Carlo Simulation Studies Joshua B."
-    },
-    {
-        "question": "Does covariate adjustment in randomized controlled trials change the bias of treatment effect estimates, or does it mainly affect residual variance, estimation uncertainty, and statistical power?",
-        "chunkId": "Multilevel Metamodels: Enhancing Inference, Interpretability, and Generalizability in Monte Carlo Simulation Studies Joshua B.-6-0",
-        "paper": "Multilevel Metamodels: Enhancing Inference, Interpretability, and Generalizability in Monte Carlo Simulation Studies Joshua B."
-    },
-    {
-        "question": "What does the three-level random slopes multilevel metamodel offer over visual or descriptive comparisons of simulation results, and how does it express the range of effects across conditions?",
-        "chunkId": "Multilevel Metamodels: Enhancing Inference, Interpretability, and Generalizability in Monte Carlo Simulation Studies Joshua B.-30-0",
-        "paper": "Multilevel Metamodels: Enhancing Inference, Interpretability, and Generalizability in Monte Carlo Simulation Studies Joshua B."
+        "question": "What do the point estimates and 95% empirical Bayes ranges from the three-level random slopes multilevel model show about how the adjusted and interacted estimators affect statistical power relative to an unadjusted model without covariates, across the different simulation conditions?",
+        "chunkId": "Multilevel Metamodels: Enhancing Inference, Interpretability, and Generalizability in Monte Carlo Simulation Studies Joshua B.-24-0"
     }
 ]
