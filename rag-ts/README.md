@@ -72,7 +72,7 @@ QDRANT_PORT=         # The port which Qdrant is binded to
 1. Create an evaluation dataset:
 
    ```bash
-   npm run create-dataset
+   npm run create-dataset file|db
    ```
 
    This generates a JSON document containing a set of evaluation samples taken from the database. Each sample contains:
@@ -83,7 +83,7 @@ QDRANT_PORT=         # The port which Qdrant is binded to
 2. Run the evaluation:
 
    ```bash
-   npm run evaluate
+   npm run evaluate file|db
    ```
 
    This outputs two metrics:
