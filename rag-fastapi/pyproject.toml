@@ -1,0 +1,10 @@
+[project]
+name = "rag-fastapi"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]>=0.168.1",
+]
+
+[tool.fastapi]
+entrypoint = "main:app" # the python module which contains the entry point
