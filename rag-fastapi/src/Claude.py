@@ -1,13 +1,18 @@
-import os
+from fastapi import HTTPException
 from anthropic import Anthropic
-from anthropic.types import Message
+from anthropic.types.content_block import ContentBlock
+from anthropic.types import MessageParam, Message
 from voyageai.object.reranking import RerankingResult
+from config import config
 
 class Claude:
     client = None
+    messages: list[MessageParam] | None = None
+
     def __init__(self):
+        self.messages = []
         self.client = Anthropic(
-            api_key=os.environ.get("ANTHROPIC_API_KEY")
+            api_key=config.anthropic_api_key.get_secret_value()
         )
 
     def query(self, query: str, docs: list[RerankingResult]) -> str:
@@ -31,19 +36,43 @@ class Claude:
                 You must not mentioned the document in the output. Just use it to build a good response. \
             """
 
+            userMessage: MessageParam = {
+                "role": 'user',
+                "content": [
+                    {
+                        "type": "text",
+                        "text": prompt
+                    }
+                ]
+            }
+            self.messages.append(userMessage)
+
             response: Message = self.client.messages.create(
                 max_tokens=1024,
-                model=os.getenv("ANTHROPIC_MODEL") or 'claude-haiku-4-5',
-                messages=[{ "role": 'user', "content": prompt }],
+                model=config.anthropic_model or 'claude-haiku-4-5',
+                messages=[ *self.messages ],
                 cache_control={ "type": 'ephemeral', "ttl": '1h' }
             )
 
             resp: str = ""
+            responseContent: list[ContentBlock] = []
             for block in response.content:
                 if block.type == 'text':
+                    responseContent.append(
+                        {
+                            "type": block.type,
+                            "text": block.text
+                        }
+                    )
                     resp = resp.join(block.text)
 
+
+            modelMessage: MessageParam = {
+                "role": "assistant",
+                "content": responseContent
+            } 
+            self.messages.append(modelMessage)
             return resp
 
         else:
-            raise RuntimeError("Query or documents are not specified")
+            raise HTTPException(status_code=404, detail="Query or documents are not specified")

@@ -1,14 +1,16 @@
 import voyageai
-import os
 from qdrant_client import QdrantClient
 from schemas.types import Chunk, ChunkScore
-import utils
+from . import utils
 from pathlib import Path
 import json
 from voyageai.object.embeddings import EmbeddingsObject
 from voyageai.object.reranking import RerankingObject
 from qdrant_client.conversions.common_types import Points, QueryResponse
+from qdrant_client.http.exceptions import ResponseHandlingException
 import bm25s
+from config import config
+from fastapi import HTTPException
 
 COLLECTION_NAME: str = "rag-papers-py"
 
@@ -22,12 +24,9 @@ class VectorDB:
 
     def __init__(self, inputFilesString: list[str], embedModelName = None, rerankModelName: str = None):
         self.voyage = voyageai.Client(
-            api_key=os.getenv("VOYAGE_API_KEY")
+            api_key=config.voyage_api_key.get_secret_value()
         )
-        self.qdrant = QdrantClient(
-            host=os.getenv('QDRANT_HOST') or 'localhost',
-            port=int(os.getenv('QDRANT_PORT')) if os.getenv('QDRANT_PORT') is not None else 6333
-        )
+        self.qdrant = QDrantClient()
 
         self.inputData = [
             Chunk(**chunk)
@@ -65,17 +64,19 @@ class VectorDB:
             await VectorDB._initDb(VectorDB.vectorDb)
             return VectorDB.vectorDb
         except (OSError, UnicodeDecodeError) as e:
-            print(f"{type(e).__name__}: {e}")
-            raise
+            raise HTTPException(status_code=400, detail=f"{e}")
 
     async def _initDb(self: VectorDB):
         if not self.qdrant:
-            raise RuntimeError("QdrantClient not initialized")
+            raise HTTPException(status_code=400, detail="QDrant client not initialized")
 
-        collSize = self.qdrant.get_collection(COLLECTION_NAME).points_count
+        collSize = self.qdrant.getCollSize(COLLECTION_NAME)
         if collSize is not None and collSize == 0:
             if self.inputData == None or len(self.inputData) == 0:
-                raise RuntimeError("Cannot initialize DB: input data not provided")
+                raise HTTPException(
+                    status_code=400,
+                    detail="Cannot initialize DB: input data not provided"
+                )
 
             chunksText: list[str] = [
                 chunk.context + '\n\n' + chunk.text
@@ -84,7 +85,7 @@ class VectorDB:
             
             embeddings: EmbeddingsObject = self.voyage.embed(
                 texts=chunksText,
-                model=os.getenv("VOYAGE_MODEL") or "voyage-3.5",
+                model=config.voyage_model or "voyage-3.5",
                 input_type="document",
                 output_dimension=1024,
                 output_dtype="float"
@@ -99,7 +100,7 @@ class VectorDB:
 
     async def search(self: VectorDB, query: str, k = 10) -> RerankingObject:
         if not self.qdrant:
-            raise RuntimeError("QdrantClient not initialized")
+            raise HTTPException(status_code=400, detail="QDrant client not initialized")
 
         queryEmbedded: list[float] = []
         if self.embeddedQueryCache.get(query):
@@ -107,7 +108,7 @@ class VectorDB:
         else:
             embeddings: EmbeddingsObject = self.voyage.embed(
                 texts=[query],
-                model=os.getenv("VOYAGE_MODEL") or "voyage-3.5",
+                model=config.voyage_model or "voyage-3.5",
                 input_type="document",
                 output_dimension=1024,
                 output_dtype="float"
@@ -119,11 +120,7 @@ class VectorDB:
             ]
             self.embeddedQueryCache[query] = queryEmbedded
 
-        response: QueryResponse = self.qdrant.query_points(
-            COLLECTION_NAME,
-            queryEmbedded
-        )
-
+        response = self.qdrant.queryPoints(COLLECTION_NAME, queryEmbedded)
         chunkScoresEmbedded = sorted(
             (
                 {"index": point.id, "score": point.score}
@@ -161,7 +158,7 @@ class VectorDB:
                 chunk.text
                 for chunk in chunks
             ],
-            model=os.getenv("RERANK_MODEL") or "rerank-2.5",
+            model=config.rerank_model or "rerank-2.5",
             top_k=k
         )
 
@@ -182,6 +179,44 @@ class VectorDB:
         ]
 
         
+class QDrantClient:
+    qdrant = None
 
+    def __init__(self):
+        # just setup the qdrant client. It seems it does not yet connect
+        self.qdrant = QdrantClient(
+            host=config.qdrant_host or 'localhost',
+            port=int(config.qdrant_port) if config.qdrant_port is not None else 6333,
+            timeout=5
+        )
 
+    def queryPoints(self, collectionName: str, queryEmbedded: list[float]) -> QueryResponse:
+        if collectionName is None:
+            raise HTTPException(status_code=404, detail="Collection not found")
+        try:
+            return self.qdrant.query_points(
+                collectionName,
+                queryEmbedded
+            )
+        except ResponseHandlingException as e:
+            raise HTTPException(status_code=503, detail=e.source.__str__())
+
+    def getCollSize(self, collectionName: str) -> int | None:
+        if collectionName is None:
+            raise HTTPException(status_code=404, detail="Collection not found")
+        try:
+            return self.qdrant.get_collection(COLLECTION_NAME).points_count
+        except ResponseHandlingException as e:
+            raise HTTPException(status_code=503, detail=e.source.__str__())
+
+    def upsert(self, collectionName: str, points: Points):
+        if collectionName is None or points is None:
+            raise HTTPException(status_code=400, detail="Cannot upsert points")
+        try:
+            self.qdrant.upsert(
+                collectionName,
+                points
+            )
+        except ResponseHandlingException as e:
+            raise HTTPException(status_code=503, detail=e.source.__str__())
             

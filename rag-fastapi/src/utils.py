@@ -1,7 +1,6 @@
 from pathlib import Path
 from voyageai.object.embeddings import EmbeddingsObject
 from qdrant_client.conversions.common_types import Points, PointStruct
-from typing import Sequence
 from schemas.types import Chunk
 from dataclasses import asdict
 
